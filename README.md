@@ -2,7 +2,7 @@
 
 One Apache Beam pipeline, run as a batch job on two runners (the Beam DirectRunner and a local Apache Flink) and as a streaming job with late data on a test stream.
 
-**Live demo:** https://gerardrecinto.github.io/stream-pipeline-lab/ shows the recorded output: identical per-user, per-minute totals from both runners, and the on-time and late panes for a window that receives late data.
+**Live demo:** https://gerardrecinto.github.io/stream-pipeline/ shows the recorded output: identical per-user, per-minute totals from both runners, and the on-time and late panes for a window that receives late data.
 
 Runs locally on a single JVM.
 
